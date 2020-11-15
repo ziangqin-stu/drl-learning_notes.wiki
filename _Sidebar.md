@@ -16,3 +16,9 @@
 * [DDPG](https://github.com/ziangqin-stu/drl-papers/wiki/Continuous-control-with-deep-reinforcement-learning)
 * [TD3](https://github.com/ziangqin-stu/drl-papers/wiki/Addressing-Function-Approximation-Error-in-Actor-Critic-Methods)
 * SAC
+
+### Meta Learning 
+* MAML
+* Reptile
+
+### Representation Learning
