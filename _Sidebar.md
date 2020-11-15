@@ -6,7 +6,7 @@
 * [Double DQN](https://github.com/ziangqin-stu/drl-papers/wiki/Deep-Reinforcement-Learning-with-Double-Q-learning)
 
 ### Policy Gradient
-* Vanilla Gradient Theorem
+* Policy Gradient Theorem
 * TRPO
 * PPO
 * AC
