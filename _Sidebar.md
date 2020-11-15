@@ -1,4 +1,6 @@
-# Introduction
+# Back Ground
+* Markov Decision Process
+* [Taxonomy of RL Algorithms](https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html#a-taxonomy-of-rl-algorithms)
 # Algorithms
 ### Q-Learning Like (value based)
 * Vanilla Q-Learning
