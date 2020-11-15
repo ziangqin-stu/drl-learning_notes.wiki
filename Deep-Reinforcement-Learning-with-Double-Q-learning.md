@@ -1,1 +1,1 @@
-[arxiv paper: Double DQN](https://arxiv.org/abs/1509.06461)
+[[arxiv paper: Double DQN](https://arxiv.org/abs/1509.06461)]
