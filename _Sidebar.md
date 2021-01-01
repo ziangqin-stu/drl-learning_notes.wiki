@@ -1,4 +1,6 @@
 # Back Ground
+# Learning Materials
+# DRL Setting
 * Markov Decision Process
 * [Taxonomy of RL Algorithms](https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html#a-taxonomy-of-rl-algorithms)
 # Algorithms
@@ -22,3 +24,5 @@
 * Reptile
 
 ### Representation Learning
+
+# Misc
