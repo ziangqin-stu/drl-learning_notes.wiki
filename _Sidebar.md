@@ -1,5 +1,8 @@
 # Back Ground
 # Learning Materials
+* Introduction Book: [Reinforcement Learning: An Introduction](http://incompleteideas.net/sutton/book/) Richard S. Sutton
+  > * This tool book provides a clear introduction to the RL principle development process and key algorithms; contains good examples.
+  > * Very helpful for beginners and people who want to review the basics quickly.
 # DRL Setting
 * Markov Decision Process
 * [Taxonomy of RL Algorithms](https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html#a-taxonomy-of-rl-algorithms)
